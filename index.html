@@ -85,9 +85,10 @@ header.site-nav.scrolled{background:rgba(7,22,40,.92);backdrop-filter:blur(12px)
 .stats-grid{display:grid;grid-template-columns:repeat(2,1fr)}
 @media(min-width:800px){.stats-grid{grid-template-columns:repeat(4,1fr)}}
 .stat{padding:26px 16px;text-align:center;border-right:1px solid var(--line)}.stat:last-child{border-right:0}
-.stat strong{font-family:"Fraunces",serif;font-size:38px;color:var(--navy);display:block;line-height:1}
+.stat strong{font-family:"Fraunces",serif;font-size:3rem;font-weight:700;color:var(--navy);display:block;line-height:1}
+.stat strong .count{font:inherit;line-height:inherit;vertical-align:baseline}
 @media(prefers-color-scheme:dark){.stat strong{color:#fff}}
-.stat span{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.stat>span{font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
 section{padding:64px 0}
 .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dark);font-weight:800;text-align:center}
 h2{font-family:"Fraunces",serif;font-size:clamp(30px,4.5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:10px 0 12px;color:var(--navy);text-align:center}
@@ -243,7 +244,7 @@ footer a{color:#a9b8cc;text-decoration:none;display:block;padding:4px 0}footer a
   <div class="stats"><div class="wrap stats-grid" id="statsGrid">
     <div class="stat"><strong><span class="count" data-target="8">0</span>+</strong><span>Destination countries</span></div>
     <div class="stat"><strong><span class="count" data-target="9">0</span></strong><span>End-to-end services</span></div>
-    <div class="stat"><strong><span class="count" data-target="5">0</span>-step</strong><span>Guided process</span></div>
+    <div class="stat"><strong><span class="count" data-target="5">0</span>-Step</strong><span>Guided process</span></div>
     <div class="stat"><strong><span class="count" data-target="100">0</span>%</strong><span>Free counselling</span></div>
   </div></div>
 
